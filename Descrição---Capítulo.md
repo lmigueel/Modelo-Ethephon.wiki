@@ -1,5 +1,3 @@
-Welcome to the Modelo-Ethephon wiki!
-
 Este repositório contém o script em R do capítulo "Modelagem de crescimento de cana-de-açúcar e cana energia sob o
 estimulo de regulador de crescimento", que tem por finalidade executar as análises de modelagem de crescimento de duas variedades de cana: convencional e energia. Além disso, foram executadas análises estatísticas comparativas entre as variedades na condição de controle e tratamento com ethephon.
 
